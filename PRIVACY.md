@@ -1,27 +1,29 @@
 # Privacy Policy — DBuddy
 
-Last updated: 2026-11-06 (theme images from our image server; before: purchases of the last hour kept for undo, rarity sell-back)
+Last updated: 2026-11-22 (other players' shared rarities spelled out; every theme with hosted images; My RPS pictures; before: theme images from our image server)
 
-DBuddy does not sell personal data, and shows no ads. Most of it works only in your browser. The optional DBling coins and foil rarity sharing use a small server of ours, and only after you press **Connect Discord**.
+DBuddy does not sell personal data, and shows no ads. Most of it works only in your browser. DBling coins and sharing your own rarities use a small server of ours, and only after you press **Connect Discord**. A few requests are made without it; every one is listed below.
 
 ## Without connecting Discord
 
-Everything stays on your device, apart from the anonymous theme count below:
+What you make and choose stays on your device:
 
 - Your settings (theme, colours, keyboard shortcuts, muted usernames, alert choices, window positions).
-- Your notes, action log, background image, your own Think and Thumbs Up emote pictures (only you see them; they are never uploaded), custom CSS, and the finishes you give your cards.
+- Your notes, action log, background image, your own Think and Thumbs Up emote pictures and Rock, Paper, Scissors pictures (only you see them; they are never uploaded), custom CSS, and the finishes you give your cards.
 
-All of this is kept in your browser's extension storage. Settings also sync between your own browsers if you use Chrome sync. You can export or import it in the Settings tab, under Backup and reset. "Reset all settings" there puts your settings back to default, removes your emote pictures, and clears the cached overframe images and the list of cards they came from. The foil images DBuddy draws for itself stay on your device until the next update redraws them. They hold nothing about you. Removing the extension erases all of it.
+All of this is kept in your browser's extension storage. Settings also sync between your own browsers if you use Chrome sync. You can export or import it in the Settings tab, under Backup and reset. "Reset all settings" there puts your settings back to default, removes your emote and Rock, Paper, Scissors pictures, and clears the cached overframe images and the list of cards they came from. The settings from before a reset or an import are kept in this browser for a day so you can undo it. The foil images DBuddy draws for itself stay on your device until the next update redraws them. They hold nothing about you. Removing the extension erases all of it.
+
+**Other players' rarities**: while Show rarities is on (it starts on), DBuddy asks our server which rarities the other player shares when you play a duel, and which ones both players share when you watch a duel or open a replay. The request carries that player's DuelingBook name, and nothing about you or your cards. It is made whether or not you have connected Discord. Our server only looks the name up and stores nothing from the request; like any request it reaches our host (Cloudflare) with your IP address, and Cloudflare keeps standard request logs for a few days, which can include the address asked for (and so the name). Switch Show rarities off in the Rarities tab to stop it.
 
 **Rarity list updates:** on install, and at most every 2 days after, DBuddy asks our server whether the list of real card rarities changed, and downloads it if so. These requests carry no account or settings, and our server keeps nothing from them. Like any request, they reach our host (Cloudflare) with your IP address, and on Firefox with the random id of your install, neither of which we store.
 
-**Anonymous theme count** (on unless you switch it off): DBuddy shows a one-time note on duelingbook.com first, and sends nothing until that note has been shown. After that, once a day, if you have not connected Discord, DBuddy sends our server only which theme you have on (or "no theme"), and our server only adds 1 to that theme's count for the day (kept 30 days). Our server keeps no id, name, account or address; Cloudflare, which hosts it, keeps standard request logs (such as your IP address) for a few days. Switch "Share anonymous theme counts" off in Settings › Privacy to stop it.
+**Anonymous theme count** (on unless you switch it off): DBuddy shows a one-time note on duelingbook.com first, and sends nothing until that note has been shown. After that, once a day, if you have not connected Discord, DBuddy sends our server only which theme you have on (or "no theme"), and our server only adds 1 to that theme's count for the day (kept 30 days). Our server keeps no id, name, account or address; Cloudflare, which hosts it, keeps standard request logs (such as your IP address) for a few days. Switch "Share anonymous theme counts" off in Settings › Privacy to stop it. On Firefox it is also sent only if you allow technical data for DBuddy.
 
 The extension reads public files from DuelingBook's own image server (images.duelingbook.com), the same ones the site loads.
 
 **Overframe images**: if you or a player you watch shows a card as Overframe (UR) or Overframe (ST), DBuddy downloads that card's overframe images from our image server (dbuddy-assets.shadow-lukic31-6cc.workers.dev). Like any web request this shows the server your IP address and which card's images were asked for. No cookie or id is sent, and we keep no logs of these requests. The images are kept in your browser so they are not downloaded again.
 
-**Theme images**: while the Mirror Flower theme is on (with Theme effects), DBuddy downloads its scene picture and hover images from the same image server, and checks a small file there once in a while that can switch them off. Like the overframe images, this shows the server your IP address and which files were asked for; no cookie or id is sent, we keep no logs, and the images are kept in your browser.
+**Theme images**: some themes download pictures from the same image server while they are on: Mirror Flower and Dominus Impulse (with Theme decorations), and Blackwing, Cyber Dragon, Frog, Sky Striker, Destiny HERO, Dracotail, Fusion, Sakura and Spell Card (with Painted backdrop). DBuddy also checks a small file there once in a while that can switch them off. Like the overframe images, this shows the server your IP address and which files were asked for; no cookie or id is sent, we keep no logs, and the images are kept in your browser.
 
 ## With "Connect Discord" (optional)
 
@@ -30,11 +32,11 @@ DBling coins, bought finishes and showing your finishes to opponents need an acc
 - **Your Discord user id**, and a **hash of your Discord email** (SHA-256, plus a masked hint such as `p•••@gmail.com`). Discord only gives us the email if it is verified. It is used only to match your Buy Me a Coffee membership and tips to your coins. We never keep the email itself, your Discord name, your messages or your password.
 - **Your coins**: balance, membership tier, whether it is paid yearly, and a history of grants, purchases, undone purchases, rarities sold back, tips and top-ups.
 - **What you bought**: the finishes and looks per card name, and a copy of the finishes your cards show, so a new browser can get them back. Your purchases of the last hour (what each bought and cost) are kept for 60 minutes so you can undo one, along with how many undos you used this month and which finishes were free pre-2.0 gifts that cannot be sold back.
-- **Your DuelingBook name**, linked when you log in, if "Show my rarities to opponents" is on. Opponents who use DBuddy then see the finishes you own. Turn it off in the Rarities tab, and your shared list is deleted.
+- **Your DuelingBook name**, linked when you log in, if Opponents see my rarities is on (it starts on). Opponents who use DBuddy then see the rarities you own. Turn it off in the Rarities tab, and your shared list is deleted.
 - **Codes**: your tip code, the creator code you used or own (creator program), your friend code, who invited you with theirs, and the players who used yours (invite a friend), with whether each one has counted for the friend reward yet.
 - **Bugs you reported** (Bug Hunter): each bug the DBuddy team confirmed for you (its severity, a link to your report, a one-line summary, the team member who confirmed it and when), your Bug Hunter level, and when you last bought something with coins (the Bug Hunter monthly coins need a purchase in the last 90 days).
-- **Which DBuddy theme you have on**: only the theme's name (or "no theme"), sent with the coin refresh, and the days of the last 30 on which each theme was on. It shows us which themes people use, so unused ones can be retired. Nothing else about your settings is sent.
-- **Joining our Discord** (the "Also join the DBuddy Discord" box at Connect Discord): Discord then also asks to let us add you to a server. That permission is used once, to add you to the DBuddy server, and is never stored. We keep whether you are in our server and whether its one-time 100 coins were paid.
+- **Which DBuddy theme you have on**: only the theme's name (or "no theme"), sent with the coin refresh, and the days of the last 30 on which each theme was on. It shows us which themes people use, so unused ones can be retired. Nothing else about your settings is sent. On Firefox it is sent only if you allow technical data for DBuddy.
+- **Joining our Discord** (only if you tick "Also join the DBuddy Discord" at Connect Discord): Discord then also asks to let us add you to a server. That permission is used once, to add you to the DBuddy server, and is never stored. We keep whether you are in our server and whether its one-time 100 coins were paid.
 - **Your Discord roles in our server** are read to give your monthly coins (Supporter, Duelist, Legend, Godlike, Coffee, Content Creator).
 
 ## Buy Me a Coffee
@@ -73,7 +75,7 @@ Our moderators see these in the staff channel, as with other coin events. A play
 ## Permissions
 
 - **storage**: to remember your settings and notes.
-- **unlimitedStorage**: so a large background image, your emote pictures and the foil images DBuddy draws fit on your device. Nothing is uploaded.
+- **unlimitedStorage**: so a large background image, your own pictures and the foil images DBuddy draws fit on your device. Nothing is uploaded.
 - **scripting**: to re-attach the extension to DuelingBook tabs that were already open when it was installed or updated, to load a theme's attack effect or animated scene from the extension's own files when a DuelingBook tab needs it, and to fill your tip code on the Buy Me a Coffee page when you click "Or tip".
 - **identity** (optional, asked when you press Connect Discord): to log in with Discord.
 - **Our points server** (optional host permission, asked with Connect Discord): to read and update your coins.
