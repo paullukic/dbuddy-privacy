@@ -1,6 +1,6 @@
 # Privacy Policy — DBuddy
 
-Last updated: 2026-12-09 (Link my email: a code mailed through Brevo; masked hints of Buy Me a Coffee emails and how long they stay; before: other players' shared rarities spelled out)
+Last updated: 2026-12-10 (Keep duel stats: your duel history stays in your browser and is never sent; before: Link my email, a code mailed through Brevo; masked hints of Buy Me a Coffee emails and how long they stay)
 
 DBuddy does not sell personal data, and shows no ads. Most of it works only in your browser. DBling coins and sharing your own rarities use a small server of ours, and only after you press **Connect Discord**. A few requests are made without it; every one is listed below.
 
@@ -9,6 +9,7 @@ DBuddy does not sell personal data, and shows no ads. Most of it works only in y
 What you make and choose stays on your device:
 
 - Your settings (theme, colours, keyboard shortcuts, muted usernames, alert choices, window positions).
+- Your duel history, only if you turn on Keep duel stats (Stats tab): for each duel you play, its result, your deck, the format, duel type, rated or not, the opponent's DuelingBook name, who went first in each game and rock-paper-scissors. It stays in this browser; you can download it (CSV or JSON) or delete it there.
 - Your notes, action log, background image, your own Think and Thumbs Up emote pictures and Rock, Paper, Scissors pictures (only you see them; they are never uploaded), custom CSS, and the finishes you give your cards.
 
 All of this is kept in your browser's extension storage. Settings also sync between your own browsers if you use Chrome sync. You can export or import it in the Settings tab, under Backup and reset. "Reset all settings" there puts your settings back to default, removes your emote and Rock, Paper, Scissors pictures, and clears the cached overframe images and the list of cards they came from. The settings from before a reset or an import are kept in this browser for a day so you can undo it. The foil images DBuddy draws for itself stay on your device until the next update redraws them. They hold nothing about you. Removing the extension erases all of it.
